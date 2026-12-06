@@ -1,0 +1,125 @@
+// Ancestors Champion — dwarven Fighter kit.
+
+ADD_KIT ~PH_Champion~
+  ~PH_Champion 1 1 1 1 1 1 1 1~ // Fighter equipment categories
+  ~PH_Champion 0 0 0 0 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 2 0 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+  ~PH_Champion 9 0 0 11 0 0~ // Minimum abilities
+  ~PH_Champion 0 0 0 0 0 0~ // Kit ability modifiers
+  ~PH_Champion 0 0 17 0 0 0~ // Dual-class requirements (to)
+  ~PH_Champion 0 0 15 0 0 0~ // Dual-class requirements (from)
+  ~PH_Champion 1 1 1 1 1 1 1 1 1~ // Alignment: any
+  ~PH_Champion 0 0 0 0 0 0~ // Dual-class options
+  ~PH_KITMOD\AncestorsChampion\clab\PHAC.2da~
+  ~K_F_H K_F_D K_F_G K_F_E K_F_HE K_F_HL K_F_HO~
+  ~0x00004000 2~
+  ~Fi0~
+  ~CHAN09 * HELM07 BAG20 RING06 RING31 * BOOT01 AMUL19 BRAC16 BELT06 AROW11,40 BULL03,40 BOLT06,40 POTN52,5 POTN04,2 POTN14,5 HAMM07 SW1H27 STAF08~
+  SAY @1401
+  SAY @1402
+  SAY @1403
+
+LAF fl#add_kit_ee STR_VAR
+    kit_name = ~PH_Champion~
+END
+
+// Copy the kit's ability icons and register the portrait icons.
+
+ACTION_FOR_EACH ~bam~ IN acavatb acavatc acchanb aceldb aceldc acgrdb acgrdc acslayb acslayc acwarb acwarc acwrdb acwrdc BEGIN
+  COPY ~PH_KITMOD\AncestorsChampion\bam\%bam%.bam~ ~override~
+END
+
+DEFINE_ACTION_FUNCTION ancestors_champion_new_portrait_icon
+  INT_VAR string = 0
+  STR_VAR bam_file = "****"
+  RET icon
+BEGIN
+  COPY_EXISTING ~statdesc.2da~ ~override~
+    COUNT_2DA_ROWS 3 count
+    READ_2DA_ENTRY (count - 1) 0 3 icon
+    SET icon += 1
+
+  APPEND ~statdesc.2da~ ~%icon% %string% %bam_file%~ UNLESS ~%bam_file%~
+END
+
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1404)
+  STR_VAR bam_file = acavatc
+  RET acchan_icon = icon
+END
+
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1416)
+  STR_VAR bam_file = acwarc
+  RET acwar_icon = icon
+END
+
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1418)
+  STR_VAR bam_file = acgrdc
+  RET acgrd_icon = icon
+END
+
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1420)
+  STR_VAR bam_file = acslayc
+  RET acslay_icon = icon
+END
+
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1422)
+  STR_VAR bam_file = aceldc
+  RET aceld_icon = icon
+END
+
+ACTION_FOR_EACH ~fx~ IN aceldi aceldo acelds acgrdi acgrdo acgrds acslayi acslayo acslays acwari acwaro acwars BEGIN
+  COPY ~PH_KITMOD\AncestorsChampion\fx\%fx%.bam~ ~override~
+  COPY ~PH_KITMOD\AncestorsChampion\fx\%fx%.vvc~ ~override~
+END
+
+COPY ~PH_KITMOD\AncestorsChampion\fx\ward\asward10.bam~ ~override~
+COPY ~PH_KITMOD\AncestorsChampion\fx\ward\asward10.vvc~ ~override~
+COPY ~PH_KITMOD\AncestorsChampion\fx\ward\asward10.pro~ ~override~
+ADD_PROJECTILE ~PH_KITMOD\AncestorsChampion\fx\ward\asward10.pro~
+
+ACTION_FOR_EACH ~wav~ IN aceldi aceldo acgrdi acgrdo acslayi acslayo acwari acwaro BEGIN
+  COPY ~PH_KITMOD\AncestorsChampion\wav\%wav%.wav~ ~override~
+END
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan1.2da~ ~override~
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan2.2da~ ~override~
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan3.2da~ ~override~
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acchan_icon END
+  SAY NAME1 @1404
+  SAY UNIDENTIFIED_DESC @1405
+
+// PHAC.2da grants GA_rmchan, so provide that resource name for the channel ability.
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan.spl~ ~override\rmchan.spl~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acchan_icon END
+  SAY NAME1 @1404
+  SAY UNIDENTIFIED_DESC @1405
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan1.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acwar_icon END
+  SAY NAME1 @1416
+  SAY UNIDENTIFIED_DESC @1417
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan2.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acgrd_icon END
+  SAY NAME1 @1418
+  SAY UNIDENTIFIED_DESC @1419
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan3.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acslay_icon END
+  SAY NAME1 @1420
+  SAY UNIDENTIFIED_DESC @1421
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchn3b.spl~ ~override~
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchn3c.spl~ ~override~
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\acchan4.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = aceld_icon END
+  SAY NAME1 @1422
+  SAY UNIDENTIFIED_DESC @1423
+

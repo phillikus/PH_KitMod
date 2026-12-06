@@ -23,6 +23,7 @@ LANGUAGE ~English~
          ~PH_KITMOD/tra/English/AstralVanguard.tra~
          ~PH_KITMOD/tra/English/VoidStalker.tra~
          ~PH_KITMOD/tra/English/Riftblade.tra~
+         ~PH_KITMOD/tra/English/AncestorsChampion.tra~
          ~PH_KITMOD/tra/English/Runemaster.tra~
 
 // Riftblade
@@ -34,6 +35,16 @@ REQUIRE_PREDICATE GAME_IS ~bgee bg2ee eet iwdee~
 PRINT ~Installing Riftblade kit...~
 
 INCLUDE ~PH_KITMOD/Riftblade/tpa/Riftblade.tpa~
+
+// Ancestor's Champion
+BEGIN ~Ancestor's Champion~
+
+REQUIRE_PREDICATE GAME_IS ~bgee bg2ee eet iwdee~
+  @1000
+
+PRINT ~Installing Ancestor's Champion kit...~
+
+INCLUDE ~PH_KITMOD/AncestorsChampion/tpa/AncestorsChampion.tpa~
 
 // Runemaster
 BEGIN ~Runemaster~

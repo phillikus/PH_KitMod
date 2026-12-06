@@ -1,0 +1,134 @@
+/* =========================== *
+ *      Ancestor's Champion    *
+ * =========================== */
+
+@1401 = ~ancestor's champion~
+@1402 = ~Ancestor's Champion~
+@1403 = ~Ancestor's Champion
+
+The Ancestor's Champion is a fighter who has forged a spiritual bond with the legendary warriors of <PRO_HISHER> clan, calling upon the strength, wisdom and fury of <PRO_HISHER> dwarven ancestors. Through ancestral channeling, <PRO_HESHE> allows their spirits to inhabit and temporarily empower <PRO_HIMHER>.
+By invoking four distinct ancestral spirits, the Ancestors Champion Champion can become a mighty warrior, an unyielding guardian, a relentless slayer or a wise elder. Each spirit brings its own strengths, abilities and fighting style, allowing the Ancestor's Champion to adapt to the demands of battle.
+
+Advantages:
+- 1st level: Gains the Ancestral Knowledge passive ability.
+
+Ancestral Knowledge:
+The Ancestor's Champion draws upon the accumulated knowledge and memories of generations of dwarven ancestors, gaining a +10 bonus to Lore at 1st level, increasing by an additional +10 every 5 levels thereafter.
+
+- 1st level: May use the Ancestral Channelling ability once per day, gaining an additional use at level 4 and every 4 levels thereafter.
+
+Ancestral Channelling:
+The Ancestor's Champion invokes one of four ancestral spirits that empowers <PRO_HIMHER> for its duration.
+
+Spirit of the Warrior:
+The Ancestor's Champion channels the strength and martial prowess of an ancient dwarven champion, improving <PRO_HISHER> offensive capabilities:
+- 1st level: +2 THAC0 and melee damage, +1 strength, immunity to fear.
+- 9th level: +4 THAC0 and melee damage, +2 strength, immunity to fear and charm.
+
+Spirit of the Guardian:
+The Ancestor's Champion channels the endurance and protective instincts of a legendary dwarven defender, improving <PRO_HISHER> defenses:
+- 1st level: +2 AC, +5% physical damage resistance, +1 constitution, immunity to stun.
+- 9th level: +4 AC, +10% physical damage resistance, +2 constitution, immunity to stun and knockback.
+
+Spirit of the Slayer (available from level 6):
+The Ancestor's Champion channels the ferocity and bloodlust of a ruthless dwarven berserker, granting <PRO_HIMHER> exceptional aggression, speed and killing power at the cost of <PRO_HISHER> own sanity.
+- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% criticial hit chance.
+- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance.
+
+Additionally, there is a 5% chance per round to go berserk for 1 round. 
+In this state, the Ancestor's Champion loses control and will attack the closest creature, regardless of its allegiance.
+
+Spirit of the Elder (available from level 12):
+The Ancestor's Champion channels the wisdom and ancient knowledge of a venerable dwarven rune keeper, guiding <PRO_HIMHER> and <PRO_HISHER> companions in battle:
+- 12th level: +30% magic resistance, +50% vision range, +1 Wisdom, +1 Charisma, immunity to backstab.
+
+Only one spirit can be active at a time and invoking a new spirit will remove the effects of the previous one.
+This ability lasts for 5 rounds + 1 round for every 2 additional levels, up to a maximum of 10 rounds at level 11.
+
+- 15th level: May use the Ancestral invocation ability once while channeling an ancestral spirit.
+
+Ancestral Invocation:
+The Champion calls upon the ancestral spirit inhabiting <PRO_HIMHER> to unleash a powerful signature technique. Each ancestor grants a unique combat ability reflecting its nature, from devastating martial strikes and protective blessings to berserker assaults and ancient runic magic:
+
+Sundering Strike (Spirit of the Warrior):
+// TODO
+
+Disadvantages:
+- Dwarves only.
+- Cannot achieve Grand Mastery.
+- Varn's Ancestral Fury can cause the Champion to go berserk and attack creatures in range, including allies. The chance increases while Blood Hunt is active.
+- The Champion's standard Fighter HLA selection is unchanged, including Greater Whirlwind Attack, Critical Strike, Power Attack, Smite, Hardiness and Warcry.
+- Dorn: 15% chance on hit to inflict a -1 AC penalty for 2 rounds with Sundering Strike.
+- Kharum: 15% chance on hit to inflict a -1 THAC0 penalty for 2 rounds with Stonebreaker.
+- Varn: Each axe has a 10% chance on hit to deal 1d4 magical damage and heal Varn for the damage dealt with Bloodletting.
+- Thurim: 10% chance on hit to inflict a -1 penalty to saving throws for 2 rounds with Rune Disruption.~
+
+@1404 = ~Ancestral Channeling~
+@1405 = ~Ancestral Channelling:
+The Ancestor's Champion invokes one of four ancestral spirits that empowers <PRO_HIMHER> for its duration.
+
+Spirit of the Warrior:
+The Ancestor's Champion channels the strength and martial prowess of an ancient dwarven champion, improving <PRO_HISHER> offensive capabilities:
+- 1st level: +2 THAC0 and melee damage, +1 strength, immunity to fear.
+- 9th level: +4 THAC0 and melee damage, +2 strength, immunity to fear and charm.
+
+Spirit of the Guardian:
+The Ancestor's Champion channels the endurance and protective instincts of a legendary dwarven defender, improving <PRO_HISHER> defenses:
+- 1st level: +2 AC, +5% physical damage resistance, +1 constitution, immunity to stun.
+- 9th level: +4 AC, +10% physical damage resistance, +2 constitution, immunity to stun and knockback.
+
+Spirit of the Slayer (available from level 6):
+The Ancestor's Champion channels the ferocity and bloodlust of a ruthless dwarven berserker, granting <PRO_HIMHER> exceptional aggression, speed and killing power at the cost of <PRO_HISHER> own sanity.
+- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% criticial hit chance.
+- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance.
+
+Additionally, there is a 5% chance per round to go berserk for 1 round. 
+In this state, the Ancestor's Champion loses control and will attack the closest creature, regardless of its allegiance.
+
+Spirit of the Elder (available from level 12):
+The Ancestor's Champion channels the wisdom and ancient knowledge of a venerable dwarven rune keeper, guiding <PRO_HIMHER> and <PRO_HISHER> companions in battle:
+- 12th level: +30% magic resistance, +50% vision range, +1 Wisdom, +1 Charisma, immunity to backstab.
+
+Only one spirit can be active at a time and invoking a new spirit will remove the effects of the previous one.
+This ability lasts for 5 rounds + 1 round for every 2 levels, up to a maximum of 10 rounds at level 11.~
+
+@1414 = ~Eternal Guardians~
+@1415 = ~Eternal Guardians:
+For 5 rounds, summon the four ancestral spirits. Each fights independently, using its own weapon and combat style.
+
+- Dorn: Two-handed sword and offensive combat.
+- Kharum: Warhammer and shield and defensive protection.
+- Varn: Dual axes and aggressive berserker combat, with a chance to attack allies.
+- Thurim: Quarterstaff, magical support and disruption.
+
+Usable once per day. The Champion retains the standard Fighter HLA selection.~
+
+@1416 = ~Warrior~
+@1417 = ~Spirit of the Warrior:
+The Ancestor's Champion channels the strength and martial prowess of an ancient dwarven champion, improving <PRO_HISHER> offensive capabilities.
+
+- 1st level: +2 THAC0 and melee damage, +1 strength, immunity to fear.
+- 9th level: +4 THAC0 and melee damage, +2 strength, immunity to fear and charm.~
+
+@1418 = ~Guardian~
+@1419 = ~Spirit of the Guardian:
+The Ancestor's Champion channels the endurance and protective instincts of a legendary dwarven defender, improving <PRO_HISHER> defenses.
+
+- 1st level: +2 AC, +5% physical damage resistance, +1 constitution, immunity to stun.
+- 9th level: +4 AC, +10% physical damage resistance, +2 constitution, immunity to stun and knockback.~
+
+@1420 = ~Slayer~
+@1421 = ~Spirit of the Slayer (available from level 6):
+The Ancestor's Champion channels the ferocity and bloodlust of a ruthless dwarven berserker, granting <PRO_HIMHER> exceptional aggression, speed and killing power at the cost of <PRO_HISHER> sanity.
+
+- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% critical hit chance.
+- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance.
+
+Additionally, there is a 5% chance per round to go berserk for 1 round. 
+In this state, the Ancestor's Champion loses control and will attack the closest creature, regardless of its allegiance.~
+
+@1422 = ~Elder~
+@1423 = ~Spirit of the Elder (available from level 12):
+The Ancestor's Champion channels the wisdom and ancient knowledge of a venerable dwarven rune keeper, guiding <PRO_HIMHER> and <PRO_HISHER> companions in battle.
+
+- 12th level: +30% magic resistance, +50% vision range, +1 Wisdom, +1 Charisma, immunity to backstab.~
