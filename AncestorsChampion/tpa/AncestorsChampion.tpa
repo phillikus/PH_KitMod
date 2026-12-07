@@ -2,15 +2,15 @@
 
 ADD_KIT ~PH_Champion~
   ~PH_Champion 1 1 1 1 1 1 1 1~ // Fighter equipment categories
-  ~PH_Champion 0 0 0 0 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 2 0 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
-  ~PH_Champion 9 0 0 11 0 0~ // Minimum abilities
+  ~PH_Champion 0 0 0 0 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+  ~PH_Champion 9 0 0 8 8 0~ // Minimum abilities
   ~PH_Champion 0 0 0 0 0 0~ // Kit ability modifiers
   ~PH_Champion 0 0 17 0 0 0~ // Dual-class requirements (to)
   ~PH_Champion 0 0 15 0 0 0~ // Dual-class requirements (from)
   ~PH_Champion 1 1 1 1 1 1 1 1 1~ // Alignment: any
   ~PH_Champion 0 0 0 0 0 0~ // Dual-class options
   ~PH_KITMOD\AncestorsChampion\clab\PHAC.2da~
-  ~K_F_H K_F_D K_F_G K_F_E K_F_HE K_F_HL K_F_HO~
+  ~K_F_D~
   ~0x00004000 2~
   ~Fi0~
   ~CHAN09 * HELM07 BAG20 RING06 RING31 * BOOT01 AMUL19 BRAC16 BELT06 AROW11,40 BULL03,40 BOLT06,40 POTN52,5 POTN04,2 POTN14,5 HAMM07 SW1H27 STAF08~
@@ -24,7 +24,7 @@ END
 
 // Copy the kit's ability icons and register the portrait icons.
 
-ACTION_FOR_EACH ~bam~ IN acavatb acavatc acchanb aceldb aceldc acgrdb acgrdc acslayb acslayc acwarb acwarc acwrdb acwrdc BEGIN
+ACTION_FOR_EACH ~bam~ IN acavatb acavatc acchanb aceldb aceldc acgrdb acgrdc achowlb achowlc acmntb acmntc acslayb acslayc acsundb acsundc acwarb acwarc acwardb acwardc acwrdb acwrdc BEGIN
   COPY ~PH_KITMOD\AncestorsChampion\bam\%bam%.bam~ ~override~
 END
 
@@ -39,6 +39,14 @@ BEGIN
     SET icon += 1
 
   APPEND ~statdesc.2da~ ~%icon% %string% %bam_file%~ UNLESS ~%bam_file%~
+END
+
+DEFINE_PATCH_MACRO ancestors_champion_set_projectile BEGIN
+  READ_LONG  0x64 ac_hdr_off
+  READ_SHORT 0x68 ac_hdr_num
+  FOR (ac_i = 0; ac_i < ac_hdr_num; ++ac_i) BEGIN
+    WRITE_SHORT (ac_hdr_off + ac_i * 0x28 + 0x26) ac_projectile
+  END
 END
 
 LAF ancestors_champion_new_portrait_icon
@@ -71,23 +79,62 @@ LAF ancestors_champion_new_portrait_icon
   RET aceld_icon = icon
 END
 
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1424)
+  STR_VAR bam_file = acsundc
+  RET acsund_icon = icon
+END
+
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1426)
+  STR_VAR bam_file = acmntc
+  RET acmnt_icon = icon
+END
+
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1428)
+  STR_VAR bam_file = acwardc
+  RET acward_icon = icon
+END
+
+LAF ancestors_champion_new_portrait_icon
+  INT_VAR string = RESOLVE_STR_REF(@1430)
+  STR_VAR bam_file = achowlc
+  RET achowl_icon = icon
+END
+
 ACTION_FOR_EACH ~fx~ IN aceldi aceldo acelds acgrdi acgrdo acgrds acslayi acslayo acslays acwari acwaro acwars BEGIN
   COPY ~PH_KITMOD\AncestorsChampion\fx\%fx%.bam~ ~override~
   COPY ~PH_KITMOD\AncestorsChampion\fx\%fx%.vvc~ ~override~
 END
 
-COPY ~PH_KITMOD\AncestorsChampion\fx\ward\asward10.bam~ ~override~
-COPY ~PH_KITMOD\AncestorsChampion\fx\ward\asward10.vvc~ ~override~
-COPY ~PH_KITMOD\AncestorsChampion\fx\ward\asward10.pro~ ~override~
-ADD_PROJECTILE ~PH_KITMOD\AncestorsChampion\fx\ward\asward10.pro~
+// Sundering Strike assets.
+ACTION_FOR_EACH ~bam~ IN acsundi acsundf BEGIN
+  COPY ~PH_KITMOD\AncestorsChampion\fx\%bam%.bam~ ~override~
+END
 
-ACTION_FOR_EACH ~wav~ IN aceldi aceldo acgrdi acgrdo acslayi acslayo acwari acwaro BEGIN
+// Ancestral Mount assets.
+ACTION_FOR_EACH ~fx~ IN acmnti acmnto acmnts BEGIN
+  COPY ~PH_KITMOD\AncestorsChampion\fx\%fx%.bam~ ~override~
+  COPY ~PH_KITMOD\AncestorsChampion\fx\%fx%.vvc~ ~override~
+END
+
+COPY ~PH_KITMOD\AncestorsChampion\fx\acward.bam~ ~override~
+COPY ~PH_KITMOD\AncestorsChampion\fx\acward.vvc~ ~override~
+COPY ~PH_KITMOD\AncestorsChampion\fx\acward.pro~ ~override~
+ADD_PROJECTILE ~PH_KITMOD\AncestorsChampion\fx\acward.pro~
+
+COPY ~PH_KITMOD\AncestorsChampion\fx\acslayh.bam~ ~override~
+
+ACTION_FOR_EACH ~wav~ IN aceldi aceldo acgrdi acgrdo acslayi acslayo acwari acwaro acrune BEGIN
   COPY ~PH_KITMOD\AncestorsChampion\wav\%wav%.wav~ ~override~
 END
 
 COPY ~PH_KITMOD\AncestorsChampion\spl\acchan1.2da~ ~override~
 COPY ~PH_KITMOD\AncestorsChampion\spl\acchan2.2da~ ~override~
 COPY ~PH_KITMOD\AncestorsChampion\spl\acchan3.2da~ ~override~
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\aclore.spl~ ~override~
 
 COPY ~PH_KITMOD\AncestorsChampion\spl\acchan.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acchan_icon END
@@ -122,4 +169,40 @@ COPY ~PH_KITMOD\AncestorsChampion\spl\acchan4.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = aceld_icon END
   SAY NAME1 @1422
   SAY UNIDENTIFIED_DESC @1423
+
+// Sundering Strike
+COPY ~PH_KITMOD\AncestorsChampion\spl\acsund.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acsund_icon END
+  SAY NAME1 @1424
+  SAY UNIDENTIFIED_DESC @1425
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\acsundh.eff~ ~override~
+COPY ~PH_KITMOD\AncestorsChampion\spl\acsundt.spl~ ~override~
+
+// Ancestral Mount
+COPY ~PH_KITMOD\AncestorsChampion\spl\acmnt.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acmnt_icon END
+  SAY NAME1 @1426
+  SAY UNIDENTIFIED_DESC @1427
+
+// Ancestral Ward
+COPY ~PH_KITMOD\AncestorsChampion\spl\acward.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acward_icon END
+  SAY NAME1 @1428
+  SAY UNIDENTIFIED_DESC @1429
+  SET ac_projectile = acward
+  LAUNCH_PATCH_MACRO ~ancestors_champion_set_projectile~
+
+// Howl of the Slayer
+COPY ~PH_KITMOD\AncestorsChampion\spl\achowl.pro~ ~override~
+ADD_PROJECTILE ~PH_KITMOD\AncestorsChampion\spl\achowl.pro~
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\achowl.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = achowl_icon END
+  SAY NAME1 @1430
+  SAY UNIDENTIFIED_DESC @1431
+  SET ac_projectile = achowl
+  LAUNCH_PATCH_MACRO ~ancestors_champion_set_projectile~
+
+COPY ~PH_KITMOD\AncestorsChampion\spl\achowlf.spl~ ~override~
 

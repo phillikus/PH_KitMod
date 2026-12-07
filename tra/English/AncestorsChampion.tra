@@ -132,3 +132,28 @@ In this state, the Ancestor's Champion loses control and will attack the closest
 The Ancestor's Champion channels the wisdom and ancient knowledge of a venerable dwarven rune keeper, guiding <PRO_HIMHER> and <PRO_HISHER> companions in battle.
 
 - 12th level: +30% magic resistance, +50% vision range, +1 Wisdom, +1 Charisma, immunity to backstab.~
+
+@1424 = ~Sundering Strike~
+@1425 = ~Sundering Strike:
+The Champion unleashes a devastating ancestral martial strike on the target.~
+
+@1426 = ~Stance of the Mountain~
+@1427 = ~Stance of the Mountain:
+The Ancestor's Champion channels the indomitable resilience of ancient Dwarven Defenders, assuming a defensive stance that allows him to withstand devastating attacks.
+The Ancestor's Champion gains +25% resistance to all forms of damage for 3 rounds as well as 50 temporary HP.~
+
+@1428 = ~Ancestral Ward~
+@1429 = ~Ancestral Ward:
+The Ancestor's Champion ...~
+
+@1430 = ~Howl of the Slayer~
+@1431 = ~Howl of the Slayer description placeholder.~
+
+TODO:
+- sub abilitiy translations / icons / effects
+- acward portrait icon + spell icon + translation
+- add acslay ability
+- slayer berserk chance
+- immunity to elder Ward ability
+
+- HLA
