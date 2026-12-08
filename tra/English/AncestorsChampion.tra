@@ -45,23 +45,29 @@ The Ancestor's Champion channels the wisdom and ancient knowledge of a venerable
 Only one spirit can be active at a time and invoking a new spirit will remove the effects of the previous one.
 This ability lasts for 5 rounds + 1 round for every 2 additional levels, up to a maximum of 10 rounds at level 11.
 
-- 15th level: May use the Ancestral invocation ability once while channeling an ancestral spirit.
+- 15th level: May use the Sundering Strike/Stance of the Mountain/Howl of the Slayer/Rune of Warding ability once while channelling the Warrior/Guardian/Slayer/Elder spirit.
 
-Ancestral Invocation:
-The Champion calls upon the ancestral spirit inhabiting <PRO_HIMHER> to unleash a powerful signature technique. Each ancestor grants a unique combat ability reflecting its nature, from devastating martial strikes and protective blessings to berserker assaults and ancient runic magic:
+Sundering Strike (Warrior):
+The Ancestor's Champion channels the martial mastery of an ancient dwarven warrior, empowering all melee attacks to weaken the physical defenses of his enemies.
+Every successful melee attack reduces the targets physical damage resistances by 15% for 2 rounds.
+This effect does not stack, subsequent applications only refresh its duration.
 
-Sundering Strike (Spirit of the Warrior):
-// TODO
+Stance of the Mountain (Guardian):
+The Ancestor's Champion channels the indomitable resilience of an ancient dwarven guardian, assuming a defensive stance that allows him to withstand devastating attacks.
+The Ancestor's Champion gains a +25% bonus to all damage resistances as well as 50 temporary hit points for the next 3 rounds.
+
+Howl of the Slayer (Slayer):
+The Ancestor's Champion unleashes a bloodthirsty ancestral battle cry, terrifying nearby enemies and weakening their resistance to hostile effects.
+All affected foes suffer a -2 penalty to all saving throws and must save vs. death or be frightened for 2 rounds.
+
+Rune of Warding (Elder):
+The Ancestor's Champion invokes ancient runic knowledge, creating a protective magical field that shields nearby companions from hostile magic and mental manipulation.
+All allies standing in the effect area of the rune gain a +2 bonus to all saving throws and +20% magic resistance as well as immunity to fear, charm and confusion.
+The Rune remains on the battlefield for 3 rounds and covers a 10ft radius.
 
 Disadvantages:
-- Dwarves only.
-- Cannot achieve Grand Mastery.
-- Varn's Ancestral Fury can cause the Champion to go berserk and attack creatures in range, including allies. The chance increases while Blood Hunt is active.
-- The Champion's standard Fighter HLA selection is unchanged, including Greater Whirlwind Attack, Critical Strike, Power Attack, Smite, Hardiness and Warcry.
-- Dorn: 15% chance on hit to inflict a -1 AC penalty for 2 rounds with Sundering Strike.
-- Kharum: 15% chance on hit to inflict a -1 THAC0 penalty for 2 rounds with Stonebreaker.
-- Varn: Each axe has a 10% chance on hit to deal 1d4 magical damage and heal Varn for the damage dealt with Bloodletting.
-- Thurim: 10% chance on hit to inflict a -1 penalty to saving throws for 2 rounds with Rune Disruption.~
+- May only achieve Mastery (3 points) in melee weapons and proficiency (1 point) in ranged weapons.
+- Race restricted to dwarves.~
 
 @1404 = ~Ancestral Channeling~
 @1405 = ~Ancestral Channelling:
@@ -135,25 +141,22 @@ The Ancestor's Champion channels the wisdom and ancient knowledge of a venerable
 
 @1424 = ~Sundering Strike~
 @1425 = ~Sundering Strike:
-The Champion unleashes a devastating ancestral martial strike on the target.~
+The Ancestor's Champion channels the martial mastery of an ancient dwarven warrior, empowering all melee attacks to weaken the physical defenses of his enemies.
+Every successful melee attack reduces the targets physical damage resistances by 15% for 2 rounds.
+This effect does not stack, subsequent applications only refresh its duration.~
 
 @1426 = ~Stance of the Mountain~
 @1427 = ~Stance of the Mountain:
-The Ancestor's Champion channels the indomitable resilience of ancient Dwarven Defenders, assuming a defensive stance that allows him to withstand devastating attacks.
-The Ancestor's Champion gains +25% resistance to all forms of damage for 3 rounds as well as 50 temporary HP.~
+The Ancestor's Champion channels the indomitable resilience of an ancient dwarven guardian, assuming a defensive stance that allows him to withstand devastating attacks.
+The Ancestor's Champion gains a +25% bonus to all damage resistances as well as 50 temporary hit points for the next 3 rounds.~
 
-@1428 = ~Ancestral Ward~
-@1429 = ~Ancestral Ward:
-The Ancestor's Champion ...~
+@1428 = ~Rune of Warding~
+@1429 = ~Rune of Warding:
+The Ancestor's Champion invokes ancient runic knowledge, creating a protective magical field that shields nearby companions from hostile magic and mental manipulation.
+All allies standing in the effect area of the rune gain a +2 bonus to all saving throws and +20% magic resistance as well as immunity to fear, charm and confusion.
+The Rune remains on the battlefield for 3 rounds and covers a 10ft radius.~
 
 @1430 = ~Howl of the Slayer~
-@1431 = ~Howl of the Slayer description placeholder.~
-
-TODO:
-- sub abilitiy translations / icons / effects
-- acward portrait icon + spell icon + translation
-- add acslay ability
-- slayer berserk chance
-- immunity to elder Ward ability
-
-- HLA
+@1431 = ~Howl of the Slayer:
+The Ancestor's Champion unleashes a bloodthirsty ancestral battle cry, terrifying nearby enemies and weakening their resistance to hostile effects.
+All affected foes suffer a -2 penalty to all saving throws and must save vs. death or be frightened for 2 rounds.~

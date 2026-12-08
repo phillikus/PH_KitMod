@@ -2,7 +2,7 @@
 
 ADD_KIT ~PH_Champion~
   ~PH_Champion 1 1 1 1 1 1 1 1~ // Fighter equipment categories
-  ~PH_Champion 0 0 0 0 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+  ~PH_Champion 0 0 0 0 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 1 1 1 1 1 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
   ~PH_Champion 9 0 0 8 8 0~ // Minimum abilities
   ~PH_Champion 0 0 0 0 0 0~ // Kit ability modifiers
   ~PH_Champion 0 0 17 0 0 0~ // Dual-class requirements (to)

@@ -28,6 +28,8 @@ The damage and slow effect improve as the Riftblade gains experience:
 - 15th level: 4d8 magic damage, 50% movement speed reduction
 - 20th level: 5d8 magic damage, 60% movement speed reduction, save penalty increases to -4
 
+This effect bypasses weapon protection spells such as Protection From Magical Weapons (requires EEex).
+
 - 4th level: Gains the Planar Ward passive ability.
 
 Planar Ward:
@@ -82,7 +84,9 @@ The damage and slow effect improve as the Riftblade gains experience:
 - 5th level: 2d8 magic damage, 30% movement speed reduction 
 - 10th level: 3d8 magic damage, 40% movement speed reduction, save penalty increases to -2
 - 15th level: 4d8 magic damage, 50% movement speed reduction
-- 20th level: 5d8 magic damage, 60% movement speed reduction, save penalty increases to -4~
+- 20th level: 5d8 magic damage, 60% movement speed reduction, save penalty increases to -4
+
+This effect bypasses weapon protection spells such as Protection From Magical Weapons (requires EEex).~
 
 @1114 = ~Mass Rift Strike~
 @1115 = ~Mass Rift Strike
