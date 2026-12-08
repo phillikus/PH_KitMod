@@ -50,12 +50,6 @@ DEFINE_PATCH_MACRO ancestors_champion_set_projectile BEGIN
 END
 
 LAF ancestors_champion_new_portrait_icon
-  INT_VAR string = RESOLVE_STR_REF(@1404)
-  STR_VAR bam_file = acavatc
-  RET acchan_icon = icon
-END
-
-LAF ancestors_champion_new_portrait_icon
   INT_VAR string = RESOLVE_STR_REF(@1416)
   STR_VAR bam_file = acwarc
   RET acwar_icon = icon
@@ -126,7 +120,7 @@ ADD_PROJECTILE ~PH_KITMOD\AncestorsChampion\fx\acward.pro~
 
 COPY ~PH_KITMOD\AncestorsChampion\fx\acslayh.bam~ ~override~
 
-ACTION_FOR_EACH ~wav~ IN aceldi aceldo acgrdi acgrdo acslayi acslayo acwari acwaro acrune BEGIN
+ACTION_FOR_EACH ~wav~ IN aceldi aceldo acgrdi acgrdo acslayi acslayo acwari acwaro acrune achowl BEGIN
   COPY ~PH_KITMOD\AncestorsChampion\wav\%wav%.wav~ ~override~
 END
 
@@ -137,13 +131,6 @@ COPY ~PH_KITMOD\AncestorsChampion\spl\acchan3.2da~ ~override~
 COPY ~PH_KITMOD\AncestorsChampion\spl\aclore.spl~ ~override~
 
 COPY ~PH_KITMOD\AncestorsChampion\spl\acchan.spl~ ~override~
-  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acchan_icon END
-  SAY NAME1 @1404
-  SAY UNIDENTIFIED_DESC @1405
-
-// PHAC.2da grants GA_rmchan, so provide that resource name for the channel ability.
-COPY ~PH_KITMOD\AncestorsChampion\spl\acchan.spl~ ~override\rmchan.spl~
-  LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acchan_icon END
   SAY NAME1 @1404
   SAY UNIDENTIFIED_DESC @1405
 
@@ -161,9 +148,6 @@ COPY ~PH_KITMOD\AncestorsChampion\spl\acchan3.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = acslay_icon END
   SAY NAME1 @1420
   SAY UNIDENTIFIED_DESC @1421
-
-COPY ~PH_KITMOD\AncestorsChampion\spl\acchn3b.spl~ ~override~
-COPY ~PH_KITMOD\AncestorsChampion\spl\acchn3c.spl~ ~override~
 
 COPY ~PH_KITMOD\AncestorsChampion\spl\acchan4.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode = 142 parameter2 = aceld_icon END

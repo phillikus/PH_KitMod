@@ -32,17 +32,14 @@ The Ancestor's Champion channels the endurance and protective instincts of a leg
 
 Spirit of the Slayer (available from level 6):
 The Ancestor's Champion channels the ferocity and bloodlust of a ruthless dwarven berserker, granting <PRO_HIMHER> exceptional aggression, speed and killing power at the cost of <PRO_HISHER> own sanity.
-- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% criticial hit chance.
-- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance.
-
-Additionally, there is a 5% chance per round to go berserk for 1 round. 
-In this state, the Ancestor's Champion loses control and will attack the closest creature, regardless of its allegiance.
+- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% criticial hit chance, -2 penalty to AC.
+- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance, -4 penalty to AC.
 
 Spirit of the Elder (available from level 12):
 The Ancestor's Champion channels the wisdom and ancient knowledge of a venerable dwarven rune keeper, guiding <PRO_HIMHER> and <PRO_HISHER> companions in battle:
 - 12th level: +30% magic resistance, +50% vision range, +1 Wisdom, +1 Charisma, immunity to backstab.
 
-Only one spirit can be active at a time and invoking a new spirit will remove the effects of the previous one.
+Only one spirit may be active at a time and channelling a new spirit will remove the effects of the previous one.
 This ability lasts for 5 rounds + 1 round for every 2 additional levels, up to a maximum of 10 rounds at level 11.
 
 - 15th level: May use the Sundering Strike/Stance of the Mountain/Howl of the Slayer/Rune of Warding ability once while channelling the Warrior/Guardian/Slayer/Elder spirit.
@@ -63,7 +60,7 @@ All affected foes suffer a -2 penalty to all saving throws and must save vs. dea
 Rune of Warding (Elder):
 The Ancestor's Champion invokes ancient runic knowledge, creating a protective magical field that shields nearby companions from hostile magic and mental manipulation.
 All allies standing in the effect area of the rune gain a +2 bonus to all saving throws and +20% magic resistance as well as immunity to fear, charm and confusion.
-The Rune remains on the battlefield for 3 rounds and covers a 10ft radius.
+The Rune remains on the battlefield for 3 rounds and covers a 10 feet radius.
 
 Disadvantages:
 - May only achieve Mastery (3 points) in melee weapons and proficiency (1 point) in ranged weapons.
@@ -85,17 +82,14 @@ The Ancestor's Champion channels the endurance and protective instincts of a leg
 
 Spirit of the Slayer (available from level 6):
 The Ancestor's Champion channels the ferocity and bloodlust of a ruthless dwarven berserker, granting <PRO_HIMHER> exceptional aggression, speed and killing power at the cost of <PRO_HISHER> own sanity.
-- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% criticial hit chance.
-- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance.
-
-Additionally, there is a 5% chance per round to go berserk for 1 round. 
-In this state, the Ancestor's Champion loses control and will attack the closest creature, regardless of its allegiance.
+- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% criticial hit chance, -2 penalty to AC.
+- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance, -4 penalty to AC.
 
 Spirit of the Elder (available from level 12):
 The Ancestor's Champion channels the wisdom and ancient knowledge of a venerable dwarven rune keeper, guiding <PRO_HIMHER> and <PRO_HISHER> companions in battle:
 - 12th level: +30% magic resistance, +50% vision range, +1 Wisdom, +1 Charisma, immunity to backstab.
 
-Only one spirit can be active at a time and invoking a new spirit will remove the effects of the previous one.
+Only one spirit may be active at a time and channelling a new spirit will remove the effects of the previous one.
 This ability lasts for 5 rounds + 1 round for every 2 levels, up to a maximum of 10 rounds at level 11.~
 
 @1414 = ~Eternal Guardians~
@@ -127,11 +121,8 @@ The Ancestor's Champion channels the endurance and protective instincts of a leg
 @1421 = ~Spirit of the Slayer (available from level 6):
 The Ancestor's Champion channels the ferocity and bloodlust of a ruthless dwarven berserker, granting <PRO_HIMHER> exceptional aggression, speed and killing power at the cost of <PRO_HISHER> sanity.
 
-- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% critical hit chance.
-- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance.
-
-Additionally, there is a 5% chance per round to go berserk for 1 round. 
-In this state, the Ancestor's Champion loses control and will attack the closest creature, regardless of its allegiance.~
+- 6th level: +1/2 APR, +20% movement speed, +2 strength, +10% critical hit chance, -2 penalty to AC..
+- 9th level: +1 APR, +40% movement speed, +4 strength, +20% critical hit chance, -4 penalty to AC.~
 
 @1422 = ~Elder~
 @1423 = ~Spirit of the Elder (available from level 12):
@@ -154,7 +145,7 @@ The Ancestor's Champion gains a +25% bonus to all damage resistances as well as 
 @1429 = ~Rune of Warding:
 The Ancestor's Champion invokes ancient runic knowledge, creating a protective magical field that shields nearby companions from hostile magic and mental manipulation.
 All allies standing in the effect area of the rune gain a +2 bonus to all saving throws and +20% magic resistance as well as immunity to fear, charm and confusion.
-The Rune remains on the battlefield for 3 rounds and covers a 10ft radius.~
+The Rune remains on the battlefield for 3 rounds and covers a 10 feet radius.~
 
 @1430 = ~Howl of the Slayer~
 @1431 = ~Howl of the Slayer:
