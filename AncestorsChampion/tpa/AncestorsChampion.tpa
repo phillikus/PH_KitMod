@@ -24,7 +24,7 @@ END
 
 // Copy the kit's ability icons and register the portrait icons.
 
-ACTION_FOR_EACH ~bam~ IN acavatb acavatc acchanb aceldb aceldc acgrdb acgrdc achowlb achowlc acmntb acmntc acslayb acslayc acsundb acsundc acwarb acwarc acwardb acwardc acwrdb acwrdc BEGIN
+ACTION_FOR_EACH ~bam~ IN acchanb aceldb aceldc acgrdb acgrdc achowlb achowlc acmntb acmntc acslayb acslayc acsundb acsundc acwarb acwarc acwardb acwardc acwrdb acwrdc BEGIN
   COPY ~PH_KITMOD\AncestorsChampion\bam\%bam%.bam~ ~override~
 END
 
