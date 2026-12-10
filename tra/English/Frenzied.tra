@@ -1,0 +1,30 @@
+@1501 = ~furybringer~
+@1502 = ~Furybringer~
+@1503 = ~Furybringer:
+
+A savage fighter whose supernatural fury spreads to those <PRO_HESHE> strikes, infecting them with uncontrollable madness and leaving them vulnerable to devastating follow-up blows. Yet the same primal rage that empowers <PRO_HIMHER> can occasionally overwhelm <PRO_HISHER> own mind.
+
+Advantages:
+
+- 1st level: Gains immunity to fear and charm.
+- 1st level: Gains the Contagious Fury passive ability.
+
+Contagious Fury:
+Melee attacks have a 15% chance to make struck targets go berserk for 3 rounds, forcing them to attack the closest creature, regardless of allegiance.
+
+- 5th level: May use Howl of Fury once per day, gaining an additional use every 5 levels thereafter.
+
+Howl of Fury:
+The Furybringer unleashes a furious howl, causing nearby enemies to go berserk for 3 rounds unless they make a successful saving throw vs. death.
+There is a 10% chance for the Furybringer to go berserk <PRO_HIMHER>self upon using this ability.
+The saving throw penalty increases to -2 at level 10 and -4 at level 20.
+
+Disadvantages:
+- Alignment restricted to chaotic
+- May only achieve proficiency (1 point) in ranged weapons~
+
+@1506 = ~Howl of Fury~
+@1507 = ~Howl of Fury:
+The Furybringer unleashes a furious howl, causing nearby enemies to go berserk for 3 rounds unless they make a successful saving throw vs. death.
+There is a 10% chance for the Furybringer to go berserk <PRO_HIMHER>self upon using this ability.
+The saving throw penalty increases to -2 at level 10 and -4 at level 20.~

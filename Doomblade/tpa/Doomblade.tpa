@@ -1,7 +1,7 @@
 ADD_KIT ~PH_Doomblade~
   ~PH_Doomblade 1 1 1 1 1 1 1 1~
   ~PH_Doomblade 0 0 0 0 0 0 0 0 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 0 0 0 0 0 2 0 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
-  ~PH_Doomblade 9 0 0 11 0 0~ // Minimum Ability - abclasrq
+  ~PH_Doomblade 9 0 0 0 0 0~ // Minimum Ability - abclasrq
   ~PH_Doomblade 0 0 0 0 0 0~ // Kit Ability Modifiers - abclsmod
   ~PH_Doomblade 0 0 17 0 0 0~ // Requirement to Dual Class (to) - abdcedsrq
   ~PH_Doomblade 0 0 15 0 0 0~ // Requirements to Dual Class (from) - abdcscrq

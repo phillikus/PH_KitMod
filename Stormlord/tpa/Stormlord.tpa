@@ -38,7 +38,7 @@ COPY_EXISTING ~CLABPA01.2DA~ ~OVERRIDE/PHSTORM.2DA~
 ADD_KIT ~PH_Stormlord~
   ~PH_Stormlord 0 0 0 0 0 0 0 0~
   ~PH_Stormlord 0 0 0 0 0 0 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
-  ~PH_Stormlord 12 0 9 0 13 17~ // Minimum Ability - abclasrq
+  ~PH_Stormlord 12 0 9 0 0 17~ // Minimum Ability - abclasrq
   ~PH_Stormlord 0 0 0 0 0 0~ // Kit Ability Modifiers - abclsmod
   ~PH_Stormlord 0 0 17 0 0 0~ // Requirement to Dual Class (to) - abdcedsrq
   ~PH_Stormlord 0 0 15 0 0 0~ // Requirements to Dual Class (from) - abdcscrq

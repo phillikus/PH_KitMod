@@ -7,7 +7,7 @@
 ADD_KIT ~PH_Runemaster~
   ~PH_Runemaster 1 1 1 1 1 1 1 1~ // Fighter equipment categories
   ~PH_Runemaster 0 0 0 0 0 0 0 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 2 0 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
-  ~PH_Runemaster 9 0 0 11 0 0~ // Minimum abilities
+  ~PH_Runemaster 9 0 0 0 0 0~ // Minimum abilities
   ~PH_Runemaster 0 0 0 0 0 0~ // Kit ability modifiers
   ~PH_Runemaster 0 0 17 0 0 0~ // Dual-class requirements (to)
   ~PH_Runemaster 0 0 15 0 0 0~ // Dual-class requirements (from)
