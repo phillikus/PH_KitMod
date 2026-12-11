@@ -1,0 +1,75 @@
+/* ===================== *
+ *    Umbral Knight      *
+ * ===================== */
+@1301 = ~umbral knight~
+@1302 = ~Umbral Knight~
+@1303 = ~Umbral Knight:
+
+The Umbral Knight is a supernatural warrior who draws <PRO_HISHER> power from the Shadowfell, a plane of perpetual gloom where darkness, death, and shadow hold dominion. Through <PRO_HISHER> connection to this plane, <PRO_HESHE> can infuse <PRO_HISHER> weapons with freezing shadow energy, envelop the battlefield in supernatural darkness and step through the shadows in an instant.
+
+Advantages:
+- 1st level: Gain permanent immunity to blindness, including magical darkness.
+- 1st level: May use the Shadow Step ability once per day, gaining an additional use every 2 levels thereafter.
+
+Shadow Step:
+The Umbral Knight dissolves into a swirl of living shadows, momentarily slipping into the Shadowfell before emerging from the darkness at a nearby location. This supernatural passage allows <PRO_HIMHER> to traverse the battlefield in an instant, escaping encirclement, bypassing obstacles, or striking from an unexpected position.
+
+- 5th level: May use the Darkness ability once per day, gaining an additional use every 5 levels thereafter.
+
+Darkness:
+The Umbral Knight opens a portal to the Shadowfell, covering a 15 food area in supernatural darkness.
+Creatures within the darkness move 25% slower, gain a +5 bonus to AC against missile attacks and must save vs. Death or be Blinded.
+Additionally, creatures within the area are no longer affected by light sensitivity (if applicable).
+
+The darkness persists for 5 rounds and affects both foes and allies alike, only the Umbral Knight is immune to its negative effects.
+
+- 8th level: Gain the Shadowfell Empowerement passive ability.
+
+Shadowfell Empowerement:
+The Umbral Knight draws strength from the Shadowfell's darkness, becoming more resilient and deadly while shrouded in its power. While inside <PRO_HISHER> own Darkness, <PRO_HESHE> gains a +2 bons to AC, THAC0, and melee damage.
+
+- 10th level: Darkness save penalty increased to -2.
+- 12th level: Shadowfell Empowerement bonuses increase to +3.
+- 16th level: Shadowfell Empowerement bonuses increase to +4.
+- 20th level: Darkness save penalty increased to -4.
+
+- May learn the Shadow Form and Hunger of Hadar high level abilities.
+
+Shadow Form:
+The Umbral Knight abandons <PRO_HISHER> physical form and becomes a manifestation of living shadow, infused with the supernatural darkness of the Shadowfell.
+For the next 5 rounds, all physical attacks directed against the Umbral Knight deal only 50% of their normal damage. During this time, <PRO_HESHE> is also under the effects of Improved Invisibility and cannot be directly targeted by spells.
+
+Hunger of Hadar:
+The Umbral Knight tears open a rift into the deepest reaches of the Shadowfell, covering a 15 food area in ravenous darkness that consumes all light and life within its grasp. Twisted shadow tendrils lash at those trapped within, while freezing and corrosive energies slowly devour their bodies.
+Creatures within the darkness suffer the effects of Darkness at a -6 save penalty. Additionally, they take 2d4 cold and 2d4 acid damage each round.
+This effect persist for 5 rounds and affects both foes and allies alike, only the Umbral Knight is immune to its negative effects.
+
+Disadvantages:
+- May not use heavy or non-bladed weapons, two-handed swords, axes, maces, hammers, flails, spears, halberds, staffs, bows, or crossbows.
+- May not learn the Hardiness and War Cry high level abilities.~
+
+@1306 = ~Darkness~
+@1307 = ~Darkness:
+The Umbral Knight opens a portal to the Shadowfell, covering a 15 food area in supernatural darkness.
+Creatures within the darkness move 50% slower, gain a +5 bonus to AC against missile attacks and must save vs. Death or be Blinded.
+Additionally, creatures within the area are no longer affected by light sensitivity (if applicable).
+
+The save penalty to Blindness increases to -2 at 12th level and -4 at 16th level.
+The darkness persists for 5 rounds and affects both foes and allies alike, only the Umbral Knight is immune to its negative effects.~
+
+@1314 = ~Shadow Step~
+@1315 = ~Shadow Step:
+The Umbral Knight dissolves into a swirl of living shadows, momentarily slipping into the Shadowfell before emerging from the darkness at a nearby location. This supernatural passage allows <PRO_HIMHER> to traverse the battlefield in an instant, escaping encirclement, bypassing obstacles, or striking from an unexpected position.~
+
+@1316 = ~Shadow Form~
+@1317 = ~Shadow Form:
+The Umbral Knight abandons <PRO_HISHER> physical form and becomes a manifestation of living shadow, infused with the supernatural darkness of the Shadowfell.
+For the next 5 rounds, all physical attacks directed against the Umbral Knight deal only 50% of their normal damage. During this time, <PRO_HESHE> is also under the effects of Improved Invisibility and cannot be directly targeted by spells.~
+
+@1318 = ~Hunger of Hadar~
+@1319 = ~Hunger of Hadar:
+The Umbral Knight tears open a rift into the deepest reaches of the Shadowfell, covering a 15 food area in ravenous darkness that consumes all light and life within its grasp. Twisted shadow tendrils lash at those trapped within, while freezing and corrosive energies slowly devour their bodies.
+Creatures within the darkness suffer the effects of Darkness at a -6 save penalty. Additionally, they take 2d4 cold and 2d4 acid damage each round.
+This effect persist for 5 rounds and affects both foes and allies alike, only the Umbral Knight is immune to its negative effects.~
+
+@1320 = ~Shadowfell Empowerement~

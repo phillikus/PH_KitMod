@@ -1,0 +1,49 @@
+/* ===================== *
+ *    Grove Warden      *
+ * ===================== */
+@1601 = ~grove warden~
+@1602 = ~Grove Warden~
+@1603 = ~Grove Warden:
+
+Grove Wardens are druids devoted to preserving the natural order against those who seek to corrupt or dominate it through magic. Through ancient druidic practices, they develop an innate resistance to hostile magic and learn powerful abjurations to protect themselves and their allies. They can disrupt spellcasting, suppress magical abilities and unravel even the most powerful arcane protections.
+
+Advantages:
+- Gains innate Magic Resistance, replacing the druid's normal elemental resistances:
+  - 1st level: 5%.
+  - 5th level: 10%.
+  - 10th level: 15%.
+  - 15th level: 20%.
+  - 20th level: 25%.
+  - 25th level: 30%.
+  - 30th level: 35%.
+- Gains access to additional Abjuration spells:
+  - 1st level: Protection from Evil.
+  - 2nd level: Resist Fear.
+  - 3rd level: Dispel Magic.
+  - 5th level: Minor Spell Deflection, Breach.
+  - 6th level: Globe of Invulnerability.
+  - 7th level: Spell Turning.
+- Hush: Gained at level 3. Overwhelms a target's senses, inflicting Blindness, Deafness and Silence. A saving throw vs. Spell negates all effects. Magic Resistance applies normally.
+  - Level 3: 2 rounds, 1 use per day.
+  - Level 9: 3 rounds, 2 uses per day.
+  - Level 15: 4 rounds, 3 uses per day.
+  - Level 21: 4 rounds, 4 uses per day.
+- Warden's Spellbreak: High-Level Ability. Grants two additional innate abilities:
+  - Pierce Shield: 1 use per day.
+  - Spellstrike: 1 use per day.
+  - Both abilities retain their original spell effects.
+
+Disadvantages:
+- Cannot shapeshift.
+- Does not gain the druid's normal elemental resistances.
+- Does not gain Poison immunity.
+- Cannot select shapeshifting-related High-Level Abilities.
+
+TODO: 
+- adjust kit description
+- implement Hush spell (silenece, blind and deafen target on failed save, more usages and multi target at higher levels)
+- add new HLAS: 
+    -> offensive: +1 bonus to casting speed, cast Spell Strike once as innate ability
+    -> defensive: +2 bonus to saving throws, cast Spell Trap once as innate ability
+
+Class: Druid.~

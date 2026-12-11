@@ -1,8 +1,6 @@
 # PH Kit Mod
 
-PH Kit Mod adds new character kits to _Baldur's Gate: Enhanced Edition_, _Baldur's Gate II: Enhanced Edition_, _Icewind Dale: Enhanced Edition_, and _Enhanced Edition Trilogy_ (EET).
-
-The kits are designed around distinct combat styles, abilities, and battlefield roles. Each kit is offered as a separate WeiDU component.
+This mod adds new character kits to _Baldur's Gate: Enhanced Edition_, _Baldur's Gate II: Enhanced Edition_, _Icewind Dale: Enhanced Edition_, and _Enhanced Edition Trilogy_ (EET).
 
 ## Requirements
 

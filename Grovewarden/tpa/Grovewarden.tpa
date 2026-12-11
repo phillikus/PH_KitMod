@@ -1,0 +1,101 @@
+// -------------------------------------------------------------------------
+// 1. CLAB  (starts from the vanilla Druid table, keeping any additional modded / changed abilities)
+// Removing poision immunity, shapeshifting and elemental resistances here to add new Grovewarden abilities.
+// -------------------------------------------------------------------------
+COPY_EXISTING ~CLABDR01.2DA~ ~override/PHGWARD.2DA~
+  REPLACE_TEXTUALLY ~GA_SPCL611 ~ ~**** ~ // shapeshift 1
+  REPLACE_TEXTUALLY ~GA_SPCL612 ~ ~**** ~ // shapeshift 2
+  REPLACE_TEXTUALLY ~GA_SPCL613 ~ ~**** ~ // shapeshift 3
+
+  REPLACE_TEXTUALLY ~AP_SPCL924 ~ ~**** ~ // poison immunity
+
+  REPLACE_TEXTUALLY ~AP_SPCL925 ~ ~**** ~ // elemental resistance 1
+  REPLACE_TEXTUALLY ~AP_SPCL926 ~ ~**** ~ // elemental resistance 2
+  REPLACE_TEXTUALLY ~AP_SPCL927 ~ ~**** ~ // elemental resistance 3
+
+  // Magic Resistance: 5% at level 1, +5 every 5 levels
+  PATCH_FOR_EACH lvl IN 1 5 10 15 20 25 30 35 40 BEGIN
+    LPF set_clab_2da_entries INT_VAR f_MinLevel = %lvl% f_MaxLevel = %lvl% STR_VAR f_Entry = AP_gwmres END
+  END
+
+  // Hush: 1 use at level 5, +1 every 5 levels
+  //PATCH_FOR_EACH lvl IN 5 10 15 20 25 30 35 40 BEGIN
+  //  LPF set_clab_2da_entries INT_VAR f_MinLevel = %lvl% f_MaxLevel = %lvl% STR_VAR f_Entry = GA_gwhush END
+  //END
+
+  // mage spells
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW321 END // Spell Thrust
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW318 END // Minor Spell Deflection
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW406 END // Minor Globe
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW419 END // Secret Word
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW510 END // Spell Immunity
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW513 END // Breach
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW602 END // Globe
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW608 END // Pierce Magic
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW701 END // Spell Turning
+  LPF set_clab_2da_entries INT_VAR f_MinLevel = 1 f_MaxLevel = 1 STR_VAR f_Entry = GA_SPGW704 END // Ruby Ray
+
+  PRETTY_PRINT_2DA
+
+ADD_KIT ~PH_Grovewarden~
+  ~PH_Grovewarden 0 0 0 0 0 0 0 0~ // Druid equipment categories
+  ~PH_Grovewarden 0 0 0 0 1 1 0 1 0 0 0 0 0 0 1 1 0 1 1 0 0 0 1 0 0 0 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~ // Weapon proficiency caps
+  ~PH_Grovewarden 0 0 0 10 12 10~ // Minimum abilities: Intelligence 10, Wisdom 12, Charisma 10
+  ~PH_Grovewarden 0 0 0 0 0 0~ // Kit ability modifiers
+  ~PH_Grovewarden 0 0 0 0 17 17~ // Dual-class requirements (to)
+  ~PH_Grovewarden 0 0 0 0 15 15~ // Dual-class requirements (from)
+  ~PH_Grovewarden 0 0 0 0 1 0 0 0 0~ // True Neutral alignment
+  ~PH_Grovewarden 1 0 0 0 0 0~ // Dual-class options
+  ~override\PHGWARD.2da~
+  ~K_D_H K_D_D K_D_G K_D_E K_D_HE K_D_HL K_D_HO~
+  ~0x00004000 11~
+  ~phg~
+  ~LEAT14 * * BAG26 RING06 RING31 * BOOT01 AMUL19 BRAC16 BELT06 AROW11,40 BULL03,40 BOLT06,40 POTN52,5 POTN04,2 POTN14,5 CLUB01 SLNG05 STAF08~
+  SAY @1601
+  SAY @1602
+  SAY @1603
+
+LAF fl#add_kit_ee
+  STR_VAR
+    kit_name = ~PH_Grovewarden~
+    hpclass = HPPRS
+END
+
+COPY_EXISTING ~LUDR0.2da~ ~override/LUPHG.2DA~
+LPF patch_remove_hla STR_VAR remove_ability = EVAL ~GA_SPPR731~ END
+LPF patch_remove_hla STR_VAR remove_ability = EVAL ~GA_SPPR732~ END
+// LPF patch_add_hla STR_VAR 2da_row = ~PHA1~ ability = ~GA_avbbod~ num_allowed = 1 END // add new hlas
+
+// copy new abilities
+COPY ~PH_KITMOD\Grovewarden\spl\gwmres.spl~ ~override~
+
+// copy anti magic spells as druid spells
+COPY_EXISTING ~SPWI321.SPL~ ~OVERRIDE/SPGW321.SPL~ // Spell Thrust
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI318.SPL~ ~OVERRIDE/SPGW318.SPL~ // Minor Spell Deflection
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI406.SPL~ ~OVERRIDE/SPGW406.SPL~ // Minor Globe
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI419.SPL~ ~OVERRIDE/SPGW419.SPL~ // Secret Word
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI510.SPL~ ~OVERRIDE/SPGW510.SPL~ // Spell Immunity
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI513.SPL~ ~OVERRIDE/SPGW513.SPL~ // Breach
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI602.SPL~ ~OVERRIDE/SPGW602.SPL~ // Globe
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI608.SPL~ ~OVERRIDE/SPGW608.SPL~ // Pierce Magic
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI701.SPL~ ~OVERRIDE/SPGW701.SPL~ // Spell Turning
+WRITE_SHORT 0X1C 2
+
+COPY_EXISTING ~SPWI704.SPL~ ~OVERRIDE/SPGW704.SPL~ // Ruby Ray
+WRITE_SHORT 0X1C 2
